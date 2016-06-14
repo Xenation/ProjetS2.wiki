@@ -8,4 +8,4 @@ Here are the parts of the game that are going to be explained :
  - Entity Layers
  - Events System
  - Tile Updates
- - Lighting
+ - [Lighting](https://github.com/Xenation/ProjetS2/wiki/Lighting)
